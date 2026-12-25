@@ -291,26 +291,6 @@ header .nav-link--primary:hover {
   }
 }
 
-.ads-card {
-  max-width: 1200px;
-  margin: 16px auto;
-  padding: 12px;
-  border: 1px dashed #1f1f1f;
-  border-radius: 8px;
-  background: #0a0a0a;
-  text-align: center;
-  color: #666;
-  font-size: 12px;
-  font-family: "Geist Mono", ui-monospace, monospace;
-}
-.ads-card span {
-  border: 1px solid #1f1f1f;
-  padding: 1px 6px;
-  border-radius: 4px;
-  margin-right: 8px;
-  font-size: 10px;
-}
-
 .sponsor-page {
   max-width: 640px;
   margin: 60px auto;
@@ -357,15 +337,16 @@ header .nav-link--primary:hover {
 .sponsor-page .sponsor-card .tier b {
   font-size: 14px;
 }
-.sponsor-page .sponsor-card .tier a {
+.sponsor-page .sponsor-card .sponsor-cta {
+  display: inline-block;
   background: #00E054;
   color: #000;
-  padding: 6px 14px;
+  padding: 10px 16px;
   border-radius: 6px;
   font-weight: 600;
   font-size: 13px;
 }
-.sponsor-page .sponsor-card .tier a:hover {
+.sponsor-page .sponsor-card .sponsor-cta:hover {
   background: #00c94b;
 }
 
